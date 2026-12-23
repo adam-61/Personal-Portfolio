@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saiful Islam Menon — CV</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: #0f172a;
+      background: #f8fafc;
+      line-height: 1.6;
+      padding: 2rem;
+    }
+    .page {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 2.5rem;
+    }
+    header {
+      border-bottom: 2px solid #0284c7;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    h1 { font-size: 2rem; letter-spacing: -0.02em; }
+    .role { color: #0284c7; font-weight: 600; margin-top: 0.25rem; }
+    .contact { font-size: 0.92rem; color: #475569; margin-top: 0.5rem; }
+    section { margin-bottom: 1.5rem; }
+    h2 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #0284c7;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 0.3rem;
+      margin-bottom: 0.75rem;
+    }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.35rem; }
+    .project { margin-bottom: 0.75rem; }
+    .project strong { color: #0f172a; }
+    .muted { color: #475569; font-size: 0.93rem; }
+    .print-btn {
+      display: inline-block;
+      margin-bottom: 1.25rem;
+      padding: 0.55rem 1.1rem;
+      background: #0284c7;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .page { border: none; padding: 0; }
+      .print-btn { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+
+    <!-- Header -->
+    <header>
+      <h1>Saiful Islam Menon</h1>
+      <p class="role">Python, Django &amp; Frontend Developer</p>
+      <p class="contact">Email: saifulmenon61@gmail.com | GitHub: github.com/adam-61 | LinkedIn: linkedin.com/in/saiful-menon-69a8a1201</p>
+    </header>
+
+    <!-- Profile Summary -->
+    <section>
+      <h2>Profile</h2>
+      <p>
+        Information Technology (IT) student focused on Python, Django, and frontend development. Interested in understanding computer hardware better and researching how computers really interact with us, with a career goal in hardware engineering, embedded systems, or systems infrastructure.
+      </p>
+    </section>
+
+    <!-- Education -->
+    <section>
+      <h2>Education</h2>
+      <div class="project">
+        <p><strong>Information Technology (IT)</strong> — Ongoing</p>
+        <p class="muted">Coursework and practical study in programming, web development, databases, and basic IT computing.</p>
+      </div>
+      <div class="project">
+        <p><strong>Web Development &amp; AI Course</strong> — Currently Enrolled</p>
+        <p class="muted">Building practical skills in Python, Django, frontend development, and AI-powered tools and workflows.</p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section>
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><strong>Backend:</strong> Python, Django, Django REST Framework, SQL &amp; Database Design</li>
+        <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript (ES6+), React, Vite, TanStack React Query</li>
+        <li><strong>IT &amp; Dev Tools:</strong> Basic IT Computing, PC Troubleshooting &amp; Diagnostics, Git, GitHub &amp; CLI Workflow</li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section>
+      <h2>Selected Projects</h2>
+      <div class="project">
+        <strong>Student Management Dashboard Using React</strong> — <span class="muted">React, Vite, React Query, Context API</span>
+        <p class="muted">Modular React dashboard with reusable components, routing, GPA honor badges, theme toggle, and API integration.</p>
+      </div>
+      <div class="project">
+        <strong>Task Manager with API Integration</strong> — <span class="muted">HTML5, CSS3, JavaScript (ES6+), Fetch API</span>
+        <p class="muted">Vanilla JS task manager showcasing async/await, event loop order, DOM manipulation, and API fetching.</p>
+      </div>
+      <div class="project">
+        <strong>FoodieExpress — Food Delivery Landing Page</strong> — <span class="muted">HTML5, Tailwind CSS, Responsive UI</span>
+        <p class="muted">Responsive landing page with category filters, customer reviews, shopping cart drawer, and promo code support.</p>
+      </div>
+      <div class="project">
+        <strong>Personal Expense Tracker</strong> — <span class="muted">HTML5, CSS3, JavaScript, localStorage</span>
+        <p class="muted">Responsive budget tracker with live totals, transaction editing, search, and browser persistence.</p>
+      </div>
+      <div class="project">
+        <strong>Mini Bank Management System API</strong> — <span class="muted">Python, Django, DRF, PostgreSQL</span>
+        <p class="muted">RESTful banking API with token authentication, accounts, deposits, withdrawals, transfers, and transaction history.</p>
+      </div>
+      <div class="project">
+        <strong>Property Rental Management System</strong> — <span class="muted">Python, Django, HTML/CSS, Auth &amp; CRUD</span>
+        <p class="muted">Role-based Django rental platform for Property Owners and Tenants with listings, dashboards, reviews, and rental requests.</p>
+      </div>
+    </section>
+
+    <!-- Interests & Career Goal -->
+    <section>
+      <h2>Interests &amp; Career Goal</h2>
+      <ul>
+        <li><strong>Interests:</strong> Computer hardware internals and how computers really interact with us.</li>
+        <li><strong>Career Goal:</strong> Hardware engineering, embedded systems, or systems infrastructure.</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
