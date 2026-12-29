@@ -83,7 +83,7 @@ python3 -m http.server 8000
 1. Push this project to a public GitHub repository.
 2. Go to **Settings → Pages**.
 3. Under **Source**, choose **Deploy from a branch**, select `main` and `/ (root)`, then click **Save**.
-4. Your site will be live at `https://github.com/adam-61/Personal-Portfolio` within a minute or two.
+4. Your site will be live at `https://www.netlify.com/` within a minute or two.
 
 ## Customization
 
